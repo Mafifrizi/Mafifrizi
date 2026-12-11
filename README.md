@@ -1,66 +1,41 @@
-<div align="center">
+<!-- Keep your existing ARES banner image block above this README content. -->
 
-  <!-- ARES Cyber Dragon Logo -->
-  <img src="./ares-logo.png" width="380" alt="ARES Mascot" />
+# Mafifrizi
 
-  <br/>
+**Information Systems Auditor · Security Researcher**  
+Tangerang, Indonesia
 
-  <!-- Dynamic Typing SVG Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=1000&color=F85149&center=true&vCenter=true&width=550&lines=Information+Systems+Auditor;Offensive+Security+Researcher;Creator+of+ARES%E2%84%A2+Red+Team+Framework;Autonomous+Active+Directory+Attack+Graphs;Adversary+Emulation+%26+Control+Validation" alt="Typing Header" />
+I focus on enterprise security, identity infrastructure, and authorized security assessment. My work explores how weaknesses emerge across enterprise environments, how attack paths can be identified and validated, and how defensive controls respond under realistic testing.
 
-  <p><i>Tangerang, Indonesia</i></p>
+## Building
 
-</div>
+### [ARES - Automated Red Team Engagement System](https://github.com/Mafifrizi/ARES)
 
----
+An ongoing project focused on authorized adversary simulation and enterprise security assessment.
 
-### 💻 Operator Terminal
+Current development areas include:
 
-```bash
-$ whoami
-kraii_ [Information Systems Auditor & Security Researcher]
+- Active Directory attack-path discovery and validation
+- Structured security assessment and operator workflows
+- Defensive telemetry assessment
+- EDR detection-resilience evaluation
 
-$ cat /etc/ares/focus.txt
-Bridging enterprise audit rigor with autonomous red team automation.
-Engineering ARES™ to validate Active Directory attack paths, test defensive
-telemetry, and assess modern EDR detection resilience.
-```
+## Areas of Focus
 
----
+- Active Directory and identity security
+- Enterprise security auditing
+- Attack-path analysis
+- Red team automation and adversary simulation
+- Defensive telemetry and EDR validation
+- Windows and Linux enterprise environments
 
-### ⚔️ Flagship Project: ARES™ (Automated Red Team Engagement System)
+## Working Principles
 
-> An offensive automation framework engineered for authorized adversary emulation, attack path discovery, and defensive control validation.
+- **Authorization first:** assess systems only within an explicitly approved scope.
+- **Evidence over assumptions:** make findings verifiable and reproducible.
+- **Actionable outcomes:** connect technical observations to practical security improvements.
 
-- **Active Directory Graph Exploitation**: Automated path traversal toward Tier-0 Domain Controllers leveraging BloodHound DAG telemetry.
-- **Modular Adversary Emulation**: 62 purpose-built offensive modules spanning Kerberoasting, DCSync, AS-REP Roasting, ADCS escalation, and memory operations.
-- **Defensive & Telemetry Validation**: Assessing detection coverage, telemetry collection, and logging blind spots across modern EDR solutions.
+## Connect
 
-<div align="center">
-  <br/>
-  <img src="https://img.shields.io/badge/Active_Directory-Kerberos-dc2626?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/BloodHound-Graph_Algorithms-ea580c?style=for-the-badge&logo=neo4j&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/EDR_Evasion-OPSEC-dc2626?style=for-the-badge&logo=target&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite_%2F_PostgreSQL-Database-2563eb?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/Docker-Isolation-0284c7?style=for-the-badge&logo=docker&logoColor=white" />
-  <br/><br/>
-  <a href="https://github.com/Mafifrizi/ARES">
-    <img src="https://img.shields.io/badge/⚔️_EXPLORE_ARES_REPOSITORY-CLICK_HERE-dc2626?style=for-the-badge" height="38" alt="Explore ARES Repository" />
-  </a>
-  <br/><br/>
-</div>
-
----
-
-### 🛡️ Domains & Specialization
-
-| Domain | Focus & Architecture |
-| :--- | :--- |
-| **Systems Auditing** | Enterprise internal control testing, security baselines, identity governance |
-| **Active Directory Security** | Domain trust relationships, ACL abuse, Kerberos delegation & Tier-0 protection |
-| **Adversary Emulation** | Attack graph automation, OPSEC-aware execution, EDR evasion research |
-| **Offensive Tooling** | Scalable security architectures, graph traversal algorithms, automation engines |
-
----
+- [GitHub](https://github.com/Mafifrizi)
+- [X](https://x.com/sacrifice9091)
