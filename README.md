@@ -35,7 +35,3 @@ Current development areas include:
 - **Evidence over assumptions:** make findings verifiable and reproducible.
 - **Actionable outcomes:** connect technical observations to practical security improvements.
 
-## Connect
-
-- [GitHub](https://github.com/Mafifrizi)
-- [X](https://x.com/sacrifice9091)
